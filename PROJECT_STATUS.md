@@ -1,8 +1,7 @@
-# Status
+# Project status
 
-Prepared as a starter on 2026-12-10.
+**Stage:** Academic feasibility framework prepared; local feasibility analysis pending.
 
-Project: cot-business-case-daycare-chemo
-Course segment: Day 2
+Completed: service concept, stakeholder/governance framing, risk register, pilot KPIs, decision gates and assumption template.
 
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+Pending: replace illustrative assumptions with verified local activity, facility, staffing and finance data; conduct sensitivity analysis. No revenue or clinical benefit is claimed.
