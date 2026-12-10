@@ -1,0 +1,9 @@
+parameter,value,unit,classification,source_or_rationale
+chairs,4,chairs,illustrative_assumption,Replace after facility assessment
+operating_hours_per_day,8,hours,illustrative_assumption,Planning placeholder only
+operating_days_per_month,22,days,illustrative_assumption,Planning placeholder only
+average_chair_hours_per_visit,4,hours,illustrative_assumption,Case-mix dependent; validate clinically
+utilisation,0.65,proportion,illustrative_assumption,Scenario input not benchmark
+monthly_fixed_cost,0,INR,local_data_required,Enter verified finance estimate
+variable_cost_per_visit,0,INR,local_data_required,Enter verified estimate
+net_revenue_per_visit,0,INR,local_data_required,Enter verified tariff and payer mix
