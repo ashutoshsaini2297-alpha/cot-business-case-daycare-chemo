@@ -1,23 +1,20 @@
-# Cot Business Case Daycare Chemo
+# Day-care Chemotherapy: Hospital Operations Business Case
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 2
+**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 2  
 **Author:** Ashutosh Saini
 
 ## Objective
-Chain-of-thought AI business case for a day-care chemotherapy unit, verified in Excel, with an AI error log.
+Develop a management feasibility framework for a hypothetical day-care chemotherapy service, including stakeholders, capacity assumptions, cost categories, risks, decision gates and pilot KPIs.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Files
+- `business_case.md`: structured business case and governance considerations.
+- `assumptions_template.csv`: explicitly labelled illustrative assumptions and fields requiring local data.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## How to use
+Replace illustrative assumptions only with verified local facility, staffing, finance and activity data. Conduct sensitivity analysis for capacity and cost before drawing conclusions.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
+## Evidence status
+This repository contains a feasibility framework, not a completed local feasibility study. No revenue, demand, clinical outcome or cost-saving claim is asserted.
 
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Safety
+Clinical eligibility, treatment and adverse-event management belong to qualified oncology professionals. This is not clinical guidance.
