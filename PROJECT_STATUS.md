@@ -1,7 +1,12 @@
 # Project status
 
-**Stage:** Academic feasibility framework prepared; local feasibility analysis pending.
+**Status:** Feasibility framework prepared; local feasibility analysis pending.
 
-Completed: service concept, stakeholder/governance framing, risk register, pilot KPIs, decision gates and assumption template.
+## Implemented
+- Service concept, stakeholder map, decision gates and pilot KPIs.
+- Risk register and cost categories.
+- Explicitly classified illustrative assumptions versus fields requiring local data.
+- Automated artifact validation: passing.
 
-Pending: replace illustrative assumptions with verified local activity, facility, staffing and finance data; conduct sensitivity analysis. No revenue or clinical benefit is claimed.
+## Still required
+Replace assumptions with verified local activity, staffing, facility and finance data; build sensitivity scenarios; obtain clinical governance input. No revenue, demand, savings or clinical outcome is asserted.
